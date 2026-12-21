@@ -4,7 +4,7 @@
   "name": "MetroFuse",
   "repo": "sweatyeggs69/MetroFuse",
   "start": {
-    "program": ["MetroFuse.exe", "usr/bin/metrofuse", "metrofuse", "AppRun"],
+    "program": ["MetroFuse.exe", "MetroFuse-Windows-x64.exe", "usr/bin/metrofuse", "metrofuse", "AppRun"],
     "args": []
   },
   "config": [
