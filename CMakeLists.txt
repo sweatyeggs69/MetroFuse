@@ -319,7 +319,7 @@ if(TARGET SDL3::SDL3)
     if(METROFUSE_PACKAGE AND WIN32)
         # Release file: the single self-contained MetroFuse.exe (static runtime, SDL, zlib; licenses
         # embedded, see F1 > About and --licenses), copied under its release name.
-        set(metrofuse_release_exe "${CMAKE_CURRENT_BINARY_DIR}/MetroFuse-${PROJECT_VERSION}-Windows-x64.exe")
+        set(metrofuse_release_exe "${CMAKE_CURRENT_BINARY_DIR}/MetroFuse-Windows-x64.exe")
         add_custom_target(package_exe
             COMMAND "${CMAKE_COMMAND}" -E copy "$<TARGET_FILE:metrofuse>" "${metrofuse_release_exe}"
             DEPENDS metrofuse
